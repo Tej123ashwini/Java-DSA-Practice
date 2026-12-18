@@ -13,6 +13,21 @@
             "name": "JobTracker",
             "database": "jobtracker",
             "username": "root"
+        },
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "JobTracker",
+            "database": "JobTracker",
+            "username": "root",
+            "askForPassword": true
         }
     ]
 }
